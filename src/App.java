@@ -17,9 +17,17 @@ public class App {
                 .email("asf@gamil.com")
                 .build();
 
+        Persona persona4 = new Persona.PersonaBuilder("Lozano", "Ramirez", "andrade jesis", "rwer324234")
+                .edad(67)
+                .telefono("345654")
+                .direccion("Calle 435 - 45343")
+                .email("43f43few@gamil.com")
+                .build();
+
         System.out.println(persona1.toString());
         System.out.println(persona2.toString());
         System.out.println(persona3.toString());
+        System.out.println(persona4.toString());
 
         System.out.println("\n\n");
 
